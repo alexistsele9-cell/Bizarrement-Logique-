@@ -1,0 +1,10 @@
+{
+  "name": "Bizarrement Logique Studio",
+  "short_name": "BL Studio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0d13",
+  "theme_color": "#101018",
+  "description": "Studio mobile de création vidéo TikTok",
+  "icons": []
+}
